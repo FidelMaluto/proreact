@@ -45,3 +45,16 @@ code {
 .email {
   color: #777;
 }
+
+footer {
+  background-color: #777;
+  text-align: center;
+}
+
+p{
+  font-weight: bold;
+}
+
+span{
+  color: #209ad3;
+}
